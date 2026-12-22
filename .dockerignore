@@ -1,0 +1,11 @@
+
+__pycache__/
+*.pyc
+.git/
+.vscode/
+.ipynb_checkpoints/
+.venv/
+venv/
+test_logs/
+test_models/
+*.zip
